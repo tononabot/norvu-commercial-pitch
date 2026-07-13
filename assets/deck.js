@@ -1,0 +1,3 @@
+const slides=[...document.querySelectorAll('.slide')];
+function go(delta){const i=slides.findIndex(s=>Math.abs(s.getBoundingClientRect().top)<innerHeight/2); const next=slides[Math.max(0,Math.min(slides.length-1,i+delta))]; next?.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});}
+addEventListener('keydown',e=>{if(['ArrowRight','PageDown',' '].includes(e.key)){e.preventDefault();go(1)} if(['ArrowLeft','PageUp'].includes(e.key)){e.preventDefault();go(-1)} if(e.key==='Home'){e.preventDefault();slides[0].scrollIntoView()} if(e.key==='End'){e.preventDefault();slides.at(-1).scrollIntoView()}});
