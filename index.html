@@ -3,162 +3,122 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Norvu · Plan comercial AI-first para comercios</title>
-  <meta name="description" content="Pitch comercial de Norvu: inventario, caja, compras y tienda en una sola verdad, preparado para agentes autorizados vía MCP.">
-  <meta name="robots" content="index,follow">
-  <link rel="canonical" href="https://tononabot.github.io/norvu-commercial-pitch/">
-  <meta property="og:title" content="Norvu · Tu negocio en una sola verdad">
-  <meta property="og:description" content="Plan comercial AI-first/MCP-ready para presentar Norvu a comercios.">
+  <title>Norvu — plataforma comercial para operación e inventario</title>
+  <meta name="description" content="Norvu centraliza inventario, ventas POS y proveedores para equipos comerciales que necesitan control operativo en tiempo real.">
+  <link rel="canonical" href="https://norvu.io/">
+  <meta name="robots" content="index, follow">
+
+  <!-- Instant client-side redirect. Search engines treat a 0-second meta refresh similarly to a redirect when server-side 301 is not available on GitHub Pages. -->
+  <meta http-equiv="refresh" content="0; url=https://norvu.io/">
+
+  <meta property="og:title" content="Norvu — operación comercial más clara">
+  <meta property="og:description" content="Inventario, POS y proveedores en una plataforma operativa para equipos comerciales.">
+  <meta property="og:url" content="https://norvu.io/">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://tononabot.github.io/norvu-commercial-pitch/">
-  <meta name="twitter:card" content="summary_large_image">
-  <link rel="stylesheet" href="assets/styles.css">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"PresentationDigitalDocument","name":"Norvu · Plan comercial AI-first","inLanguage":"es-CO","about":{"@type":"SoftwareApplication","name":"Norvu","applicationCategory":"BusinessApplication"},"provider":{"@type":"Organization","name":"Ramos Labs"}}</script>
+  <meta property="og:locale" content="es_CO">
+  <meta name="twitter:card" content="summary">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Norvu",
+    "url": "https://norvu.io/",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "Web",
+    "description": "Norvu centraliza inventario, ventas POS y proveedores para equipos comerciales que necesitan control operativo en tiempo real."
+  }
+  </script>
+
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #071018;
+      --card: #0d1b27;
+      --text: #f4fbff;
+      --muted: #b6c8d6;
+      --accent: #67e8f9;
+      --accent-2: #a7f3d0;
+    }
+    * { box-sizing: border-box; }
+    html, body { min-height: 100%; }
+    body {
+      margin: 0;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+      background:
+        radial-gradient(circle at 20% 20%, rgba(103, 232, 249, .16), transparent 28rem),
+        radial-gradient(circle at 80% 80%, rgba(167, 243, 208, .12), transparent 30rem),
+        var(--bg);
+      color: var(--text);
+      font: 16px/1.55 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    main {
+      width: min(100%, 680px);
+      padding: clamp(28px, 6vw, 56px);
+      border: 1px solid rgba(255,255,255,.12);
+      border-radius: 28px;
+      background: linear-gradient(145deg, rgba(13,27,39,.94), rgba(8,18,28,.84));
+      box-shadow: 0 24px 80px rgba(0,0,0,.35);
+      text-align: center;
+    }
+    .mark {
+      width: 72px;
+      height: 72px;
+      margin: 0 auto 24px;
+      border-radius: 24px;
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      display: grid;
+      place-items: center;
+      color: #05202a;
+      font-weight: 900;
+      letter-spacing: -.08em;
+      font-size: 30px;
+    }
+    h1 {
+      margin: 0 0 12px;
+      font-size: clamp(2rem, 7vw, 4rem);
+      line-height: .95;
+      letter-spacing: -.06em;
+    }
+    p {
+      margin: 0 auto 24px;
+      max-width: 54ch;
+      color: var(--muted);
+      font-size: clamp(1rem, 2.4vw, 1.15rem);
+    }
+    a {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 48px;
+      padding: 12px 18px;
+      border-radius: 999px;
+      color: #05202a;
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      font-weight: 800;
+      text-decoration: none;
+    }
+    a:focus-visible {
+      outline: 3px solid #ffffff;
+      outline-offset: 4px;
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      main { animation: rise .5s ease both; }
+      @keyframes rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+    }
+  </style>
+  <script>
+    window.location.replace('https://norvu.io/');
+  </script>
 </head>
 <body>
-<a class="skip-link" href="#main">Saltar al contenido</a>
-<header class="topbar" aria-label="Barra superior">
-  <a class="brand" href="#slide-1" aria-label="Norvu pitch inicio"><span class="brand-mark" aria-hidden="true">N</span><span><strong>Norvu</strong><small>Plan comercial · AI-first</small></span></a>
-  <nav aria-label="Navegación de la presentación">
-    <a href="#slide-4">Oferta</a>
-    <a href="#slide-8">Planes</a>
-    <a href="#slide-12">DIAN</a>
-    <a class="download" href="Norvu-plan-comercial.pptx">Descargar Keynote/PPTX</a>
-  </nav>
-</header>
-<main id="main" class="deck" tabindex="-1">
-  <section id="slide-1" class="slide hero" aria-labelledby="s1-title">
-    <p class="eyebrow">Para comercios que ya venden, pero operan repartidos</p>
-    <h1 id="s1-title">Tu negocio en una sola verdad. Listo para agentes.</h1>
-    <p class="lead">Norvu une inventario, caja, compras y tienda online. Y cuando quieras, un agente autorizado como ChatGPT, Claude o Hermes puede leer, vigilar y ayudarte a operar con permisos y auditoría.</p>
-    <div class="hero-grid" aria-label="Resumen visual Norvu">
-      <div class="signal-card"><span>Inventario</span><strong>Stock real</strong></div>
-      <div class="signal-card"><span>Caja</span><strong>Ventas claras</strong></div>
-      <div class="signal-card"><span>Tienda</span><strong>Un catálogo</strong></div>
-      <div class="signal-card"><span>Agentes</span><strong>Con permiso</strong></div>
-    </div>
-  </section>
-
-  <section id="slide-2" class="slide split" aria-labelledby="s2-title">
-    <div><p class="eyebrow">El problema</p><h2 id="s2-title">El comercio moderno no falla por vender poco. Falla por operar a ciegas.</h2><p>WhatsApp decide, Excel corrige, la caja cuenta otra historia y la tienda online se queda atrás.</p></div>
-    <ul class="pain-list" aria-label="Dolores operativos">
-      <li><span>01</span>Stock que nadie confía.</li>
-      <li><span>02</span>Ventas físicas y online desconectadas.</li>
-      <li><span>03</span>Compras hechas a ojo.</li>
-      <li><span>04</span>Reportes que llegan tarde.</li>
-    </ul>
-  </section>
-
-  <section id="slide-3" class="slide visual" aria-labelledby="s3-title">
-    <p class="eyebrow">La transformación</p><h2 id="s3-title">De herramientas sueltas a una operación que se puede leer, medir y operar.</h2>
-    <div class="before-after" role="img" aria-label="Antes: Excel, WhatsApp y caja aislada. Después: Norvu conecta inventario, POS, tienda, compras y agentes autorizados.">
-      <div><strong>Antes</strong><span>Excel</span><span>WhatsApp</span><span>Caja aislada</span><span>Tienda duplicada</span></div>
-      <svg aria-hidden="true" viewBox="0 0 420 120"><path d="M20 60 C120 10, 180 110, 280 60 S370 42 400 60"/><circle cx="20" cy="60"/><circle cx="210" cy="76"/><circle cx="400" cy="60"/></svg>
-      <div><strong>Con Norvu</strong><span>Inventario único</span><span>POS</span><span>Compras</span><span>Storefront</span><span>MCP seguro</span></div>
-    </div>
-  </section>
-
-  <section id="slide-4" class="slide" aria-labelledby="s4-title">
-    <p class="eyebrow">La oferta</p><h2 id="s4-title">Norvu no es un chatbot. Es una suite operativa MCP-ready.</h2>
-    <div class="cards three">
-      <article><h3>Software operativo</h3><p>Inventario, POS, compras, tienda y DIAN trabajando sobre la misma fuente de verdad.</p></article>
-      <article><h3>Capa MCP segura</h3><p>Lectura, acciones aprobadas, scopes, límites y auditoría por tenant y plan.</p></article>
-      <article><h3>AI Ops opcional</h3><p>Hermes se configura aparte para clientes que quieren agente dedicado y administrado.</p></article>
-    </div>
-  </section>
-
-  <section id="slide-5" class="slide split" aria-labelledby="s5-title">
-    <div><p class="eyebrow">Cómo se adopta</p><h2 id="s5-title">El negocio avanza por etapas. No necesita comprar “todo” el primer día.</h2></div>
-    <ol class="journey">
-      <li><strong>Ordenar</strong><span>Inventario confiable.</span></li>
-      <li><strong>Vender</strong><span>Caja y documentos claros.</span></li>
-      <li><strong>Conectar</strong><span>Tienda online con el mismo catálogo.</span></li>
-      <li><strong>Operar con agentes</strong><span>Supervisión y acciones con aprobación.</span></li>
-    </ol>
-  </section>
-
-  <section id="slide-6" class="slide visual dark" aria-labelledby="s6-title">
-    <p class="eyebrow">MCP explicado simple</p><h2 id="s6-title">Tu agente puede preguntar y proponer. Norvu decide qué puede ejecutar.</h2>
-    <div class="mcp-flow" role="img" aria-label="Flujo MCP: ChatGPT Claude o Hermes consulta Norvu; Norvu valida scopes, plan y aprobación; luego ejecuta y audita.">
-      <span>ChatGPT / Claude / Hermes</span><i>→</i><span>MCP tools</span><i>→</i><span>Permisos + plan</span><i>→</i><span>Aprobación</span><i>→</i><span>Audit log</span>
-    </div>
-  </section>
-
-  <section id="slide-7" class="slide" aria-labelledby="s7-title">
-    <p class="eyebrow">Lo que sí puede decirse</p><h2 id="s7-title">IA con control, no automatización irresponsable.</h2>
-    <div class="contrast-grid">
-      <div class="yes"><h3>Sí</h3><p>“Agentes autorizados pueden leer, vigilar y preparar acciones.”</p><p>“Nada sensible cambia sin aprobación.”</p><p>“Cada acción queda auditada.”</p></div>
-      <div class="no"><h3>No</h3><p>“Chatbot incluido.”</p><p>“IA ilimitada.”</p><p>“Automatiza todo sin intervención.”</p></div>
-    </div>
-  </section>
-
-  <section id="slide-8" class="slide pricing" aria-labelledby="s8-title">
-    <p class="eyebrow">Planes</p><h2 id="s8-title">Una escalera simple: de orden a operación omnicanal.</h2>
-    <div class="price-grid">
-      <article><span>Gratis</span><strong>$0</strong><p>Inventario liviano para empezar sin tarjeta.</p></article>
-      <article><span>Control AI</span><strong>$89k</strong><p>Inventario completo + DIAN básico + MCP read-only.</p></article>
-      <article><span>Mostrador AI</span><strong>$149k</strong><p>POS, cierre de caja, ventas y reportes read-only.</p></article>
-      <article class="featured"><span>Omnicanal AI</span><strong>$299k</strong><p>POS + tienda + compras + MCP read/write con aprobación.</p></article>
-      <article><span>Empresa AI Ops</span><strong>desde $599k</strong><p>Multi-sede, governance, workflows y límites ampliados.</p></article>
-    </div>
-    <p class="note">COP/mes. Anual: pagas 10 meses y usas 12.</p>
-  </section>
-
-  <section id="slide-9" class="slide" aria-labelledby="s9-title">
-    <p class="eyebrow">Plan recomendado</p><h2 id="s9-title">Omnicanal AI es el ancla: donde Norvu se vuelve difícil de reemplazar.</h2>
-    <div class="cards four compact">
-      <article><strong>6 usuarios</strong><span>Equipo completo</span></article>
-      <article><strong>3 bodegas</strong><span>Stock por ubicación</span></article>
-      <article><strong>2 cajas</strong><span>Operación física</span></article>
-      <article><strong>1 storefront</strong><span>Venta online</span></article>
-      <article><strong>500 DIAN</strong><span>Docs/mes incluidos</span></article>
-      <article><strong>MCP write</strong><span>Con aprobación humana</span></article>
-      <article><strong>Workflows</strong><span>Rutinas programadas</span></article>
-      <article><strong>Auditoría</strong><span>Qué leyó y ejecutó el agente</span></article>
-    </div>
-  </section>
-
-  <section id="slide-10" class="slide split" aria-labelledby="s10-title">
-    <div><p class="eyebrow">Hermes AI Ops</p><h2 id="s10-title">Para clientes que quieren un agente dedicado, Hermes se vende aparte.</h2><p>Norvu es la plataforma. Hermes es el operador agentic administrado por RamosLabs/TononaBot.</p></div>
-    <div class="offer-stack">
-      <article><span>Setup único</span><strong>$600k–$1.5M+</strong><p>VPS/runtime, conexión MCP, permisos, secretos y primeros workflows.</p></article>
-      <article><span>Managed mensual</span><strong>$99k–$249k</strong><p>Monitoreo, upgrades, backups, logs, tuning y soporte.</p></article>
-    </div>
-  </section>
-
-  <section id="slide-11" class="slide" aria-labelledby="s11-title">
-    <p class="eyebrow">Add-ons</p><h2 id="s11-title">El crecimiento se monetiza sin castigar al cliente pequeño.</h2>
-    <div class="add-ons">
-      <span>Usuario extra · $19k</span><span>Bodega extra · $29k</span><span>Caja extra · $49k</span><span>Storefront extra · $69k</span><span>Conectores · $39k–$79k</span><span>Onboarding · $300k–$900k</span>
-    </div>
-  </section>
-
-  <section id="slide-12" class="slide split" aria-labelledby="s12-title">
-    <div><p class="eyebrow">DIAN docs/mes</p><h2 id="s12-title">El cupo DIAN protege margen y hace transparente el costo fiscal.</h2><p>Cuenta solo cuando hay transmisión/aceptación o consumo real del proveedor tecnológico.</p></div>
-    <ul class="dian-list">
-      <li><strong>Control AI</strong><span>50 docs/mes</span></li>
-      <li><strong>Mostrador AI</strong><span>200 docs/mes</span></li>
-      <li><strong>Omnicanal AI</strong><span>500 docs/mes</span></li>
-      <li><strong>Empresa AI Ops</strong><span>2.000+ docs/mes</span></li>
-      <li><strong>Excedente</strong><span>~$150/doc adicional</span></li>
-    </ul>
-  </section>
-
-  <section id="slide-13" class="slide visual" aria-labelledby="s13-title">
-    <p class="eyebrow">Por qué comprar ahora</p><h2 id="s13-title">El comercio que ordena sus datos hoy puede operar con agentes mañana.</h2>
-    <div class="bridge">
-      <span>Hoy: control del negocio</span><span>→</span><span>Mañana: operación agentic segura</span>
-    </div>
-    <p class="lead small">Norvu pone las reglas, los permisos y la auditoría antes de prometer automatización.</p>
-  </section>
-
-  <section id="slide-14" class="slide final" aria-labelledby="s14-title">
-    <p class="eyebrow">Cierre</p><h2 id="s14-title">Norvu convierte el comercio en un sistema que se entiende, se controla y se puede operar con IA.</h2>
-    <p class="lead">El pitch no es “tenemos IA”. Es: **tu negocio deja de depender de chats, hojas sueltas y memoria humana**.</p>
-    <a class="cta" href="Norvu-plan-comercial.pptx">Descargar presentación Keynote/PPTX</a>
-  </section>
-</main>
-<footer class="footer"><p>Paleta inspirada en Ramos Labs: ink, paper, hairlines y acento teal. Sin claims de credibilidad inventados.</p><p><kbd>←</kbd> <kbd>→</kbd> para navegar.</p></footer>
-<script src="assets/deck.js" defer></script>
+  <main aria-labelledby="title">
+    <div class="mark" aria-hidden="true">N</div>
+    <h1 id="title">Norvu ahora vive en Norvu.io</h1>
+    <p>Te estamos llevando al sitio oficial de Norvu: inventario, POS y proveedores conectados para operar con más claridad.</p>
+    <a href="https://norvu.io/" rel="canonical">Ir a Norvu.io</a>
+  </main>
 </body>
 </html>

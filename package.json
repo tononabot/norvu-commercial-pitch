@@ -1,1 +1,1 @@
-{"scripts":{"build:pptx":"node scripts/build-pptx.mjs","check":"node scripts/check-html.mjs"},"dependencies":{"pptxgenjs":"^3.12.0"},"devDependencies":{}}
+{"scripts":{"check":"node scripts/check-html.mjs"},"devDependencies":{}}
